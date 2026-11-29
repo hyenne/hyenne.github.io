@@ -26,9 +26,6 @@ h3 { font-size:1.07rem; }
 .meta { color:var(--muted); font-size:.9rem; }
 article p + p { margin-top:.6rem; }
 .entry-context { margin-top:.7rem; max-width:45rem; }
-.project-highlight { margin:1.2rem 0; padding:.25rem 0 .25rem 1rem; border-inline-start:2px solid var(--accent); }
-.project-highlight h4 { margin:0 0 .35rem; font-size:1rem; }
-.project-highlight p { max-width:43rem; }
 article ul { margin:.85rem 0 0; padding-inline-start:1.4rem; list-style:disc outside; }
 article li + li { margin-top:.55rem; }
 article li::marker { color:var(--accent); }
@@ -56,17 +53,12 @@ article li::marker { color:var(--accent); }
 <div class="entry"><h3>NEXPACE Limited</h3><p class="meta">Feb 2025 – Present</p></div>
 <p class="meta">Software Engineer · Abu Dhabi, UAE</p>
 <p class="entry-context">Continued building backend services for MapleStory Universe, the blockchain gaming ecosystem that includes MapleStory N. Expanded the accounting systems used for financial reporting, audit, and reconciliation.</p>
-<div class="project-highlight">
-<h4>From on-chain events to auditable financial records</h4>
-<p>When transaction classification rules changed, historical records had to be reprocessed for financial reporting. I traced the affected records through the Go pipeline and worked with infrastructure engineers to plan the correction and rerun the affected aggregations. I checked the rebuilt records against on-chain balances. Later, I built backfill jobs and automated daily balance checks into the Snowflake pipeline.</p>
-</div>
 <ul>
-<li>Build Go services backed by MySQL and gRPC to classify and aggregate blockchain transactions for financial reporting.</li>
-<li>Expanded the Django and Vue accounting back office with transaction search and management, change histories, revenue reports, and ledgers showing balances by wallet and asset.</li>
-<li>Proposed moving accounting workloads from MySQL to Snowflake and built pipelines with data integrity checks, retries, backfills, and automated daily balance reconciliation.</li>
-<li>Extended transaction indexing from the dedicated Avalanche subnet to Avalanche C-Chain and adapted reporting to aggregate activity by chain.</li>
+<li>Proposed moving accounting workloads from MySQL to Snowflake and built pipelines to reprocess historical data and check daily accounting balances against on-chain records.</li>
+<li>Build Go services to classify and aggregate blockchain transactions for financial reporting. Extended indexing to Avalanche C-Chain and updated reporting to aggregate activity by chain.</li>
+<li>Expanded the Django and Vue accounting back office with transaction search and management, audit trails, revenue reports, and wallet-level ledgers.</li>
+<li>Added purchase cancellation and refund handling for late card payments to a live web store for in-game items. Wrote automated tests for both workflows and extended the back-office tools for payment operations.</li>
 <li>Developed and tested Solidity contracts to track fees for individual game builders and creators and control who can claim them.</li>
-<li>Took over development of a live web store for in-game items. Extended card payment workflows with purchase cancellation and refund handling, built back-office tools for payment operations, and added automated tests.</li>
 </ul>
 </article>
 <article>
@@ -77,7 +69,6 @@ article li::marker { color:var(--accent); }
 <li>Built a Go indexer for MapleStory Universe’s dedicated Avalanche subnet. Used batched RPC calls, internal transaction traces, and ABI decoding to track native asset, token, and NFT transfers, attribute gas fees, and record wallet balances before and after transfers.</li>
 <li>Designed accounting data models with the finance team and built gRPC APIs for managing accounts and classifying transfers.</li>
 <li>Built the initial Django and Vue accounting back office, including transaction search, filtering, and pagination.</li>
-<li>Maintained Kubernetes and Helm deployments and extended tooling for managing contract executor permissions across environments.</li>
 </ul>
 </article>
 <article>
@@ -86,8 +77,7 @@ article li::marker { color:var(--accent); }
 <p class="entry-context">Developed account-abstraction wallets and transaction services at ShardLab, the innovation arm of Hashed. Continued developing DerbyStars alongside that work.</p>
 <ul>
 <li>Developed zkSync smart wallets for the SEABW 2024 event app and deferred wallet deployment until a user’s first transaction.</li>
-<li>Built serverless transaction processing with AWS Lambda, SNS, SQS, and DynamoDB. Added transaction status tracking and built login and wallet history pages.</li>
-<li>Built a DerbyStars smart contract that used Chainlink VRF to award randomized token rewards when players burned in-game items. Also developed a race results oracle and prototyped a Discord bot and ERC-4626 staking.</li>
+<li>Built serverless transaction processing with AWS Lambda, SNS, SQS, and DynamoDB to track transaction status and show users their wallet history.</li>
 </ul>
 </article>
 <article>
@@ -96,8 +86,7 @@ article li::marker { color:var(--accent); }
 <p class="entry-context">Developed smart contracts and backend services for DerbyStars, a game on Polygon where players raise, race, and trade horses. The project was supported by Hashed and Web3 incubator Unopnd.</p>
 <ul>
 <li>Built Solidity marketplace contracts that enabled purchases with multiple payment tokens. Documented contract behavior for a third-party security audit and addressed the findings.</li>
-<li>Built a queue-based Polygon event pipeline that resumed from saved checkpoints after a restart. Added duplicate detection and consistency checks to identify missing events after chain reorganizations.</li>
-<li>Built an operations dashboard for blockchain events, errors, and API usage.</li>
+<li>Built a queue-based pipeline with RabbitMQ and Redis to track and process Polygon events.</li>
 </ul>
 </article>
 </section>

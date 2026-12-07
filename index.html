@@ -12,11 +12,12 @@ body { margin:0; background:var(--paper); color:var(--ink); font: 1rem/1.65 syst
 main { max-width:54rem; margin:auto; padding:clamp(2rem,8vw,5rem) clamp(1.25rem,5vw,3rem); }
 h1,h2,h3,p { margin:0; }
 h1,h2,h3,.tagline { text-wrap:balance; }
-.intro,.entry-context,article li,#research article > p { text-wrap:pretty; }
+.entry-context,article li { text-wrap:pretty; }
 .keep-together { white-space:nowrap; }
 h1 { font-size:clamp(2.75rem,8vw,4.5rem); letter-spacing:-0.06em; line-height:1.1; }
 .tagline { margin-top:.6rem; color:var(--accent); font-size:1.15rem; font-weight:600; }
 .intro { max-width:40rem; margin-top:1.35rem; }
+.intro-line { display:block; text-wrap:balance; }
 nav { display:flex; flex-wrap:wrap; column-gap:1.25rem; row-gap:.35rem; margin-top:1.4rem; }
 a { color:var(--accent); text-underline-offset:.22em; }
 a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
@@ -33,7 +34,7 @@ article ul { margin:.85rem 0 0; padding-inline-start:1.4rem; list-style:disc out
 article li + li { margin-top:.55rem; }
 article li::marker { color:var(--accent); }
 .education-list { margin:0; padding-inline-start:1.4rem; }
-.research-link { margin-top:1.45rem; }
+.research-link { display:block; margin-top:.2rem; font-size:.92rem; }
 @media print { body {background:white;} main {padding:0;} nav {display:none;} article {break-inside:auto;} h2,h3 {break-after:avoid;} li {break-inside:avoid;} section {margin-top:1.5rem; padding-top:.75rem;} }
 </style>
 </head>
@@ -42,7 +43,10 @@ article li::marker { color:var(--accent); }
 <header>
 <h1>Hyein Lee</h1>
 <p class="tagline"><span class="keep-together">Backend Engineer</span> · Go, <span class="keep-together">Transaction Data</span> &amp; <span class="keep-together">Internal Tools</span></p>
-<p class="intro">I build backend services and internal tools. At NEXPACE, I build Go services for transaction reporting and work on card payments, written in Java, for a live game item store.</p>
+<p class="intro">
+<span class="intro-line">At NEXPACE, I build Go services and internal tools for <span class="keep-together">transaction reporting</span>.</span>
+<span class="intro-line">I also work on <span class="keep-together">card payments in Java</span> <span class="keep-together">for a live game item store</span>.</span>
+</p>
 <nav aria-label="Profile and page links">
 <a href="HyeinLee_CV.pdf" download="HyeinLee_CV.pdf">CV (PDF)</a>
 <a href="https://www.linkedin.com/in/hyeinlee601/">LinkedIn</a>
@@ -97,20 +101,11 @@ article li::marker { color:var(--accent); }
 <article>
 <h3>KAIST</h3>
 <ul class="education-list">
-<li>M.S. in Industrial Design, Human–Computer Interaction · 2018–2020</li>
+<li>M.S. in Industrial Design, <span class="keep-together">Human–Computer Interaction</span> · <span class="keep-together">2018–2020</span>
+<a class="research-link" href="https://thehil6014.wixsite.com/mysite">HCI research portfolio</a></li>
 <li>B.S. in Industrial Design, cum laude · 2013–2018</li>
 </ul>
 </article>
-</section>
-<section id="research" aria-labelledby="research-heading">
-<h2 id="research-heading">Selected HCI research</h2>
-<article><div class="entry"><h3><a href="https://make.kaist.ac.kr/project/2020-mascreen">MAScreen</a></h3><p class="meta">SIGGRAPH Asia Emerging Technologies · 2020</p></div>
-<p>A wearable display that makes mouth movements and speech cues visible through a mask. First author and demo presenter.</p></article>
-<article><div class="entry"><h3><a href="https://make.kaist.ac.kr/project/2020-schemaboard">SchemaBoard</a></h3><p class="meta">UIST · 2020</p></div>
-<p>A system that guides circuit assembly on a breadboard using visual feedback. <span class="keep-together">Co-author.</span></p></article>
-<article><div class="entry"><h3><a href="https://make.kaist.ac.kr/project/2019-virtualcomponent">VirtualComponent</a></h3><p class="meta">CHI · 2019</p></div>
-<p>A <span class="keep-together">mixed-reality</span> tool for adjusting physical circuit components through a digital interface. <span class="keep-together">Co-author.</span></p></article>
-<p class="research-link"><a href="https://thehil6014.wixsite.com/mysite">View my HCI research portfolio</a></p>
 </section>
 </main>
 </body>
